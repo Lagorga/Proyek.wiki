@@ -1,0 +1,8 @@
+$ git clone git:
+// github.com/lagorga/grit.git
+
+$ git status
+# On branch master
+nothing to commit, working directory clean
+
+# Lagorga on
