@@ -1,0 +1,7 @@
+$ git tag
+v0.1
+v1.3
+
+$ git add *.c
+$ git add README
+$ git commit –m 'versi awal proyek'
